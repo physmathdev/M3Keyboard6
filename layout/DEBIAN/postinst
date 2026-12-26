@@ -1,0 +1,4 @@
+#!/bin/sh
+# Reload SpringBoard (and the Preferences icon cache) after installation.
+killall -9 SpringBoard >/dev/null 2>&1 || true
+exit 0

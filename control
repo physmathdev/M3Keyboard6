@@ -1,0 +1,12 @@
+Package: com.physmath.m3keyboard6
+Name: Material 3 Keyboard 6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Material 3 Expressive keyboard for iOS 6. Restyles every iOS 6 system keyboard and the Emoji keyboard (all languages and Emoji) with tonal surfaces, bold rounded keys, expressive press animations and dynamic accent colours. Includes six Material You accent palettes and a hue-wheel colour picker for absolutely any contrast/accent colour. Also supports a custom photo keyboard background: keys become translucent glass so the picture remains visible, and the custom background can be disabled at any time. Optional falling snowflakes and flying Boykisser cats can be enabled in Settings. Caps/Shift letters are drawn larger, lowercase letters smaller, and the active Shift/Caps Lock key is highlighted. Requires a jailbroken iOS 6 device with MobileSubstrate.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 6.0), firmware (<< 7.0)
+Homepage: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
+Depiction: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
+Icon: file:///Library/PreferenceBundles/M3Keyboard6Preferences.bundle/icon@full.png

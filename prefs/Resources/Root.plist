@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>General</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enabled</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>expressive</string>
+			<key>label</key>
+			<string>Expressive Press Animation</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Material You Theme</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<string>auto</string>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>appearance</string>
+			<key>label</key>
+			<string>Appearance</string>
+			<key>validTitles</key>
+			<array>
+				<string>Auto (Follow Keyboard)</string>
+				<string>Light</string>
+				<string>Dark</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<string>auto</string>
+				<string>light</string>
+				<string>dark</string>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<string>violet</string>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>accent</string>
+			<key>label</key>
+			<string>Accent Color</string>
+			<key>validTitles</key>
+			<array>
+				<string>Violet</string>
+				<string>Blue</string>
+				<string>Teal</string>
+				<string>Green</string>
+				<string>Orange</string>
+				<string>Rose</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<string>violet</string>
+				<string>blue</string>
+				<string>teal</string>
+				<string>green</string>
+				<string>orange</string>
+				<string>rose</string>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Enable this to use absolutely any colour instead of the six presets. Hue covers the full colour wheel; Saturation and Lightness allow pastel, vivid, dark or light colours. The chosen colour is used for pressed keys, Return and the Material accents.</string>
+			<key>label</key>
+			<string>Custom Contrast Color</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>customEnabled</string>
+			<key>label</key>
+			<string>Use Custom Color</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>M3CustomColorController</string>
+			<key>label</key>
+			<string>Custom Color Wheel</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Choose any photo from the album. Keys become translucent glass so your picture stays visible, while labels and borders keep them readable. Turn Use Custom Background off to return to the normal Material background.</string>
+			<key>label</key>
+			<string>Custom Keyboard Background</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>customBackgroundEnabled</string>
+			<key>label</key>
+			<string>Use Custom Background</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>chooseBackgroundImage:</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Choose Background Image…</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>removeBackgroundImage:</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Remove Background Image</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Snowflakes and flying Boykisser cats fall over the keyboard. Both effects are optional and can be turned off at any time.</string>
+			<key>label</key>
+			<string>Falling Effects</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>snowEnabled</string>
+			<key>label</key>
+			<string>Falling Snowflakes</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.physmath.m3keyboard6</string>
+			<key>key</key>
+			<string>catsEnabled</string>
+			<key>label</key>
+			<string>Flying Boykisser Cats</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Material 3 Keyboard 6</string>
+</dict>
+</plist>

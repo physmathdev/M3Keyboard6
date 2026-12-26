@@ -1,0 +1,55 @@
+#!/bin/bash
+# Minimal rsync shim for this build machine (rsync is not installed).
+# Supports the -a/-ra style copies and --exclude used by Theos.
+set -e
+
+srcs=()
+excludes=()
+while [ $# -gt 0 ]; do
+    case "$1" in
+        --exclude)
+            excludes+=("$2")
+            shift 2
+            ;;
+        --exclude=*)
+            excludes+=("${1#--exclude=}")
+            shift
+            ;;
+        --*|-*)
+            shift
+            ;;
+        *)
+            srcs+=("$1")
+            shift
+            ;;
+    esac
+done
+
+if [ ${#srcs[@]} -lt 2 ]; then
+    exit 0
+fi
+
+dest="${srcs[$(( ${#srcs[@]} - 1 ))]}"
+count=$(( ${#srcs[@]} - 1 ))
+mkdir -p "$dest"
+
+for ((i = 0; i < count; i++)); do
+    src="${srcs[$i]}"
+    if [ -d "$src" ]; then
+        if [[ "$src" == */ ]]; then
+            if [ ${#excludes[@]} -eq 0 ]; then
+                cp -a "$src." "$dest/"
+            else
+                exargs=()
+                for e in "${excludes[@]}"; do
+                    exargs+=("--exclude=$e")
+                done
+                (cd "$src" && tar "${exargs[@]}" -cf - .) | (cd "$dest" && tar -xf -)
+            fi
+        else
+            cp -a "$src" "$dest/"
+        fi
+    else
+        cp -a "$src" "$dest/"
+    fi
+done
